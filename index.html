@@ -3,111 +3,246 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Autotouch AI: AI-first sales engagement for growing sales teams</title>
-<meta name="description" content="Autotouch is the AI-first sales engagement platform for growing sales teams. AI agents research accounts, find verified emails and mobiles, build sequences and queue parallel-dialer calls.">
+<title>Autotouch AI — AI-First Outbound Harness, MCP Server &amp; Open-Source SDKs</title>
+<meta name="description" content="Autotouch is the AI-first sales engagement platform for growing sales teams. AI agents research accounts, find verified emails and mobiles, build sequences and queue parallel-dialer calls. Reps approve every email and message before it goes out.">
 <link rel="canonical" href="https://autotouch-ai.github.io/">
-<link rel="icon" href="https://www.autotouch.ai/icon-512x512.png">
+<link rel="icon" href="https://xngmfnzrpywxbiqozmtj.supabase.co/storage/v1/object/public/listing-public/brand/icon-1024x1024.png">
+<meta property="og:type" content="website">
 <meta property="og:title" content="Autotouch AI: Your outbound harness for AI sales engagement">
-<meta property="og:description" content="AI-first sales engagement for growing sales teams. Built by sales reps.">
+<meta property="og:description" content="AI-first sales engagement for growing sales teams. Built by sales reps. Live no-signup demo with 50 free credits, MCP server, REST API, CLI, and open-source SDKs.">
 <meta property="og:url" content="https://autotouch-ai.github.io/">
 <meta property="og:image" content="https://xngmfnzrpywxbiqozmtj.supabase.co/storage/v1/object/public/listing-public/screenshots/home-screen.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Autotouch AI","url":"https://www.autotouch.ai","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Autotouch is the AI-first sales engagement platform for growing sales teams.","publisher":{"@type":"Organization","name":"Autotouch AI","url":"https://www.autotouch.ai","logo":"https://www.autotouch.ai/icon-512x512.png","sameAs":["https://www.linkedin.com/company/autotouch-ai/","https://www.crunchbase.com/organization/autotouch-ai","https://www.producthunt.com/products/autotouch-ai","https://github.com/Autotouch-AI"]}}
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Autotouch AI",
+  "url": "https://www.autotouch.ai",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "description": "Autotouch is the AI-first sales engagement platform for growing sales teams. AI agents research accounts, find verified emails and mobiles, build sequences and queue parallel-dialer calls. Reps approve every email and message before it goes out, and have the conversations.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Autotouch AI",
+    "foundingDate": "2024-06",
+    "url": "https://www.autotouch.ai",
+    "email": "nic@autotouch.ai",
+    "logo": "https://xngmfnzrpywxbiqozmtj.supabase.co/storage/v1/object/public/listing-public/brand/icon-1024x1024.png",
+    "sameAs": [
+      "https://www.linkedin.com/company/autotouch-ai/",
+      "https://www.crunchbase.com/organization/autotouch-ai",
+      "https://www.producthunt.com/products/autotouch-ai",
+      "https://github.com/Autotouch-AI"
+    ]
+  }
+}
 </script>
 <style>
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:#1a1a1a;line-height:1.6;background:#fff}
-main{max-width:920px;margin:0 auto;padding:32px 20px 64px}
-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:16px;border-bottom:1px solid #eee}
-header img{height:34px}
-h1{font-size:2.1rem;line-height:1.25;margin:40px 0 8px}
-h2{font-size:1.35rem;margin:40px 0 12px}
-.tag{font-size:1.15rem;color:#555;margin:0 0 20px}
-.btn{display:inline-block;padding:10px 18px;border-radius:8px;background:#111;color:#fff;text-decoration:none;font-weight:600;margin:4px 8px 4px 0}
-.btn.alt{background:#fff;color:#111;border:1px solid #ccc}
-figure{margin:20px 0}
-figure img{width:100%;border:1px solid #e5e5e5;border-radius:10px}
-figcaption{font-size:.9rem;color:#666;margin-top:6px}
-table{border-collapse:collapse;width:100%}
-td,th{border:1px solid #e5e5e5;padding:8px 10px;text-align:left;vertical-align:top}
-footer{margin-top:56px;padding-top:16px;border-top:1px solid #eee;font-size:.9rem;color:#666}
-a{color:#0a58ca}
+:root{--navy:#0b1220;--slate:#0f172a;--body:#334155;--muted:#64748b;--blue:#2563eb;--blue-soft:#eff6ff;--border:#e2e8f0;--card:#f8fafc;--code:#1e293b}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--body);line-height:1.65;background:#fff}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{background:var(--navy);color:#fff;border-top:4px solid var(--blue)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.brand{display:inline-flex;align-items:center;gap:10px;color:#fff;font-weight:700;font-size:1.05rem;letter-spacing:.02em}
+.brand img{width:34px;height:34px;border-radius:8px;background:#fff;padding:3px}
+nav{display:flex;flex-wrap:wrap;gap:16px;font-size:.93rem}
+nav a{color:#cbd5e1;font-weight:500}
+nav a:hover{color:#fff}
+.hero{padding:44px 0 48px}
+.pill{display:inline-block;padding:4px 12px;border-radius:999px;background:#172554;border:1px solid #2563eb;color:#93c5fd;font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.hero h1{color:#fff;font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.2;margin:16px 0 10px}
+.hero .tag{color:#93c5fd;font-size:1.1rem;margin:0 0 16px;font-weight:500}
+.hero p.lead{color:#cbd5e1;max-width:740px;font-size:1.03rem;margin:0 0 24px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;background:var(--blue);color:#fff;font-weight:600;font-size:.95rem}
+.btn:hover{background:#1d4ed8;text-decoration:none}
+.btn.alt{background:transparent;color:#fff;border:1px solid #475569}
+.btn.alt:hover{border-color:#94a3b8}
+.demo-note{color:#94a3b8;font-size:.88rem;margin-left:4px}
+main{padding:40px 0 64px}
+section{margin-bottom:48px}
+h2{color:var(--slate);font-size:1.5rem;margin:0 0 14px;padding-bottom:8px;border-bottom:1px solid var(--border)}
+h3{color:var(--slate);font-size:1.05rem;margin:0 0 6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px}
+.card.blue{background:var(--blue-soft);border-color:#bfdbfe}
+pre{background:var(--code);color:#e2e8f0;padding:14px 16px;border-radius:8px;overflow-x:auto;font-size:.86rem;line-height:1.5;margin:10px 0}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:.88em}
+p code,li code,td code{background:#f1f5f9;color:#0f172a;padding:2px 5px;border-radius:4px}
+table{border-collapse:collapse;width:100%;font-size:.93rem}
+th{background:var(--slate);color:#fff;text-align:left;padding:10px 12px}
+td{border-bottom:1px solid var(--border);padding:10px 12px;vertical-align:top}
+tr:nth-child(even) td{background:var(--card)}
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:10px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+figure{margin:0;background:#fff;border:1px solid var(--border);border-radius:10px;overflow:hidden}
+figure img{display:block;width:100%;height:auto;border-bottom:1px solid var(--border)}
+figcaption{padding:10px 12px;font-size:.87rem;color:var(--muted)}
+ul.clean{padding-left:20px;margin:0}
+ul.clean li{margin-bottom:8px}
+footer{border-top:1px solid var(--border);padding:26px 0 42px;color:var(--muted);font-size:.9rem}
+.foot-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 </style>
 </head>
 <body>
-<main>
-<header>
-<a href="https://www.autotouch.ai"><img src="https://www.autotouch.ai/brand/main_logo_sm.png" alt="Autotouch AI"></a>
-<nav><a href="https://www.autotouch.ai/docs">Docs</a> &middot; <a href="https://www.autotouch.ai/blog">Blog</a> &middot; <a href="https://www.autotouch.ai/talk-to-sales">Talk to sales</a></nav>
-</header>
+<div class="topbar">
+  <div class="wrap">
+    <header>
+      <a class="brand" href="https://www.autotouch.ai" rel="noopener">
+        <img src="https://xngmfnzrpywxbiqozmtj.supabase.co/storage/v1/object/public/listing-public/brand/icon-1024x1024.png" alt="Autotouch AI icon">
+        <span>Autotouch AI</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="https://www.autotouch.ai" rel="noopener">Homepage</a>
+        <a href="https://www.autotouch.ai/docs" rel="noopener">Docs</a>
+        <a href="https://github.com/Autotouch-AI/autotouch-mcp" rel="noopener">MCP Server</a>
+        <a href="https://github.com/Autotouch-AI/autotouch-go" rel="noopener">Go CLI &amp; SDK</a>
+        <a href="https://www.autotouch.ai/blog" rel="noopener">Blog</a>
+        <a href="https://www.autotouch.ai/talk-to-sales" rel="noopener">Talk to Sales</a>
+      </nav>
+    </header>
+    <div class="hero">
+      <span class="pill">Platform &amp; Open-Source Developer Hub</span>
+      <h1>Your outbound harness for AI sales engagement.</h1>
+      <p class="tag">AI-first sales engagement for growing sales teams. Built by sales reps.</p>
+      <p class="lead">Autotouch is the AI-first sales engagement platform for growing sales teams. AI agents research accounts, find verified emails and mobiles, build sequences and queue parallel-dialer calls. Reps approve every email and message before it goes out, and have the conversations.</p>
+      <div class="actions">
+        <a class="btn" href="https://www.autotouch.ai" rel="noopener">Try Live Demo (50 Free Credits)</a>
+        <a class="btn alt" href="https://www.autotouch.ai/docs" rel="noopener">Read Developer Docs</a>
+        <a class="btn alt" href="https://github.com/Autotouch-AI" rel="noopener">Explore GitHub Org</a>
+        <span class="demo-note">No signup required for live demo &middot; No free plan</span>
+      </div>
+    </div>
+  </div>
+</div>
 
-<h1>Your outbound harness for AI sales engagement.</h1>
-<p class="tag">AI-first sales engagement for growing sales teams. Built by sales reps.</p>
-<p>Autotouch is the AI-first sales engagement platform for growing sales teams. AI agents research accounts, find verified emails and mobiles, build sequences and queue parallel-dialer calls. Reps approve what ships and have the conversations.</p>
-<p><a class="btn" href="https://www.autotouch.ai">Visit autotouch.ai</a><a class="btn alt" href="https://www.autotouch.ai/talk-to-sales">Request a demo</a></p>
+<main class="wrap">
+  <section id="overview">
+    <h2>What Autotouch Does</h2>
+    <p>Autotouch is the outbound harness that replaces the stack reps juggle (data tool, research, sequencer and dialer) with one platform. Give an AI agent a job in one prompt: it researches accounts, finds verified emails and mobiles through a waterfall of providers, and drafts multichannel sequences across email, calls and LinkedIn. Actions finds your best accounts and prospects showing intent, and agents help you act on them: each proposed next step comes with the evidence and who to contact, ready for a rep to approve. Reps approve every email and message before it goes out, then work a parallel dialer (up to 6 lines at once) and one inbox for replies. Two-way sync with Attio and HubSpot, plus Salesforce, and an API, CLI and MCP server for teams that build.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Account Research &amp; Buying Signals</h3>
+        <p>Research Tables with AI research columns, HTTP/webhook columns, and auto-run rules paired with Actions that surface hiring, funding, job changes, company news, and LinkedIn posts.</p>
+      </div>
+      <div class="card">
+        <h3>Verified Emails &amp; Mobiles</h3>
+        <p>Multi-provider waterfall enrichment for verified work emails and direct mobile numbers, plus a <a href="https://chromewebstore.google.com/detail/autotouch/mdlhhegpockemnjpbpbllimlgddplcle" rel="noopener">Chrome Extension</a> for building lists and sequences from LinkedIn.</p>
+      </div>
+      <div class="card">
+        <h3>Multichannel, Parallel Dialer &amp; Inbox</h3>
+        <p>Branching sequences across email, phone calls, and LinkedIn, a power &amp; parallel dialer (up to 6 lines at once) with local presence and voicemail detection, and one Unified Inbox.</p>
+      </div>
+    </div>
+  </section>
 
-<figure><img src="https://xngmfnzrpywxbiqozmtj.supabase.co/storage/v1/object/public/listing-public/screenshots/home-screen.png" alt="Autotouch home screen" loading="lazy"><figcaption>Home: ask the agent for outbound help, and review AI-suggested actions with fit scores and buying signals.</figcaption></figure>
+  <section id="developers">
+    <h2>MCP Server, REST API, CLI &amp; Webhook Starter</h2>
+    <p>Run outbound with the built-in agent, or drive Autotouch from Claude, Claude Code, ChatGPT, Codex, CI/CD jobs, and internal revenue systems.</p>
+    <div class="grid">
+      <div class="card blue">
+        <h3>Remote &amp; npm MCP Server</h3>
+        <p>Connect ChatGPT, Claude, Claude Code, or any MCP client over Streamable HTTP with OAuth sign-in, or run locally via npm.</p>
+        <pre><code># Remote Streamable HTTP MCP URL
+https://app.autotouch.ai/api/connected-apps/mcp
 
-<h2>What Autotouch does</h2>
-<p>Autotouch is the outbound harness that replaces the stack reps juggle (data tool, research, sequencer and dialer) with one platform. Give an AI agent a job in one prompt: it researches accounts, finds verified emails and mobiles through a waterfall of providers, and drafts multichannel sequences across email, LinkedIn and calls. Actions finds your best accounts and prospects showing intent, and agents help you act on them: each proposed next step comes with the evidence and who to contact, ready for a rep to approve. Reps review and approve what ships, then work a parallel dialer and one inbox for replies. Two-way sync with Attio and HubSpot, plus Salesforce, and an API, CLI and MCP server for teams that build.</p>
+# Local stdio MCP server
+npx @autotouch/mcp</code></pre>
+        <p><a href="https://github.com/Autotouch-AI/autotouch-mcp" rel="noopener">Autotouch-AI/autotouch-mcp</a> &middot; <a href="https://www.autotouch.ai/docs/api/connect-chatgpt-claude" rel="noopener">MCP Setup Docs</a></p>
+      </div>
+      <div class="card">
+        <h3>REST API, Go CLI &amp; Python CLI</h3>
+        <p>Query leads, companies, contact channels, and workspace auth via <code>https://app.autotouch.ai/api/leads/</code> or from the terminal.</p>
+        <pre><code># Go CLI (autotouch-go)
+autotouch auth check
+autotouch leads query --limit 25
 
-<h2>Key features</h2>
-<ul>
-<li>AI agents that research accounts, build lists and draft sequences from one prompt, with rep approval</li>
-<li>Actions: automatically finds your best accounts and prospects showing intent (hiring, funding, job changes, company news, relationship history) and uses AI agents to help you act on them: each proposed next step comes with the evidence and who to contact, ready for a rep to approve</li>
-<li>Research Tables with AI research, people, email and phone finder, HTTP and webhook columns, auto-run rules</li>
-<li>Waterfall enrichment for verified work emails and mobile numbers</li>
-<li>Multichannel sequences: email, phone calls, LinkedIn and SMS</li>
-<li>Power dialer and parallel dialer with local presence and voicemail detection</li>
-<li>Unified Inbox for email and LinkedIn replies</li>
-<li>Signals: job changes, hiring, funding, company news, LinkedIn posts</li>
-<li>CRM: Attio and HubSpot two-way sync; Salesforce import, deal mapping, activity logging</li>
-<li>REST API, CLI, MCP server, inbound and outbound webhooks</li>
-</ul>
+# Python CLI
+pipx install autotouch-cli</code></pre>
+        <p><a href="https://www.autotouch.ai/docs" rel="noopener">REST API Docs</a> &middot; <a href="https://github.com/Autotouch-AI/autotouch-go" rel="noopener">Autotouch-AI/autotouch-go</a></p>
+      </div>
+    </div>
 
-<h2>Product tour</h2>
-<figure><img src="https://xngmfnzrpywxbiqozmtj.supabase.co/storage/v1/object/public/listing-public/screenshots/research-table-harness.png" alt="Research table built through the agent harness" loading="lazy"><figcaption>Research table built through the agent harness: ask for a list in chat (SDR managers in San Francisco) and the agent builds a 154-row research table, then suggests next steps.</figcaption></figure>
-<figure><img src="https://xngmfnzrpywxbiqozmtj.supabase.co/storage/v1/object/public/listing-public/screenshots/agent-actions.png" alt="Agent actions" loading="lazy"><figcaption>Agent actions: suggested next steps with fit scores and why now, approve or dismiss.</figcaption></figure>
-<figure><img src="https://xngmfnzrpywxbiqozmtj.supabase.co/storage/v1/object/public/listing-public/screenshots/signals.png" alt="Buying signals" loading="lazy"><figcaption>Buying signals: hiring and company news scored for fit.</figcaption></figure>
-<figure><img src="https://xngmfnzrpywxbiqozmtj.supabase.co/storage/v1/object/public/listing-public/screenshots/tasks-list-view.png" alt="Tasks list view" loading="lazy"><figcaption>Tasks: work email, call and LinkedIn tasks with the research and a drafted message ready for review.</figcaption></figure>
-<figure><img src="https://xngmfnzrpywxbiqozmtj.supabase.co/storage/v1/object/public/listing-public/screenshots/call-focus-mode.png" alt="Dialer focus mode" loading="lazy"><figcaption>Dialer focus mode: call queue, AI call summary and prospect context on one screen.</figcaption></figure>
-<figure><img src="https://xngmfnzrpywxbiqozmtj.supabase.co/storage/v1/object/public/listing-public/screenshots/call-list-mode.png" alt="Parallel dialer call list" loading="lazy"><figcaption>Parallel dialer call list: work calls across time zones.</figcaption></figure>
-<figure><img src="https://xngmfnzrpywxbiqozmtj.supabase.co/storage/v1/object/public/listing-public/screenshots/sequence-builder.png" alt="Multichannel sequence builder" loading="lazy"><figcaption>Multichannel sequence builder: one sequence branches on contact data and LinkedIn connection state across email and LinkedIn steps.</figcaption></figure>
+    <div class="card" style="margin-top:16px">
+      <h3>Inbound Webhook Starter (GHCR Multi-Arch + One-Click Deploys)</h3>
+      <p>Lightweight TypeScript webhook receiver and live status dashboard for routing inbound leads and CRM events into Autotouch. Published as a multi-arch GHCR container (<code>linux/amd64</code> &amp; <code>linux/arm64</code>) with one-click deploy templates for Railway, Vercel, Render, Netlify, Fly.io, and Docker.</p>
+      <pre><code>docker run -p 3000:3000 -e AUTOTOUCH_API_KEY=your_key ghcr.io/autotouch-ai/autotouch-webhook-starter</code></pre>
+      <p><a href="https://github.com/Autotouch-AI/autotouch-webhook-starter" rel="noopener">Autotouch-AI/autotouch-webhook-starter</a></p>
+    </div>
+  </section>
 
-<h2>Who it is for</h2>
-<p>Growing B2B sales teams whose reps run outbound themselves: SDR managers, VP Sales, Founders and Heads of Sales. Built by sales reps.</p>
+  <section id="sdks">
+    <h2>Open-Source Polyglot SDKs</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Language / Registry</th><th>Official Repository</th><th>Highlights</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>TypeScript / JSR</td><td><a href="https://github.com/Autotouch-AI/autotouch-js" rel="noopener">Autotouch-AI/autotouch-js</a></td><td>Typed JS/TS client for Node.js, Deno, Bun, and edge runtimes</td></tr>
+          <tr><td>Python / PyPI</td><td><a href="https://github.com/Autotouch-AI/autotouch-python" rel="noopener">Autotouch-AI/autotouch-python</a></td><td>Python SDK paired with <code>pipx install autotouch-cli</code></td></tr>
+          <tr><td>Go</td><td><a href="https://github.com/Autotouch-AI/autotouch-go" rel="noopener">Autotouch-AI/autotouch-go</a></td><td>Zero-dependency Go 1.21+ SDK &amp; standalone CLI binary</td></tr>
+          <tr><td>Rust</td><td><a href="https://github.com/Autotouch-AI/autotouch-rust" rel="noopener">Autotouch-AI/autotouch-rust</a></td><td>Typed Rust client for high-throughput enrichment pipelines</td></tr>
+          <tr><td>PHP</td><td><a href="https://github.com/Autotouch-AI/autotouch-php" rel="noopener">Autotouch-AI/autotouch-php</a></td><td>Composer-ready PHP client for CRM and backend sync</td></tr>
+          <tr><td>Ruby</td><td><a href="https://github.com/Autotouch-AI/autotouch-ruby" rel="noopener">Autotouch-AI/autotouch-ruby</a></td><td>Ruby gem for Rails apps and outbound automation scripts</td></tr>
+          <tr><td>Swift</td><td><a href="https://github.com/Autotouch-AI/autotouch-swift" rel="noopener">Autotouch-AI/autotouch-swift</a></td><td>Swift Package Manager SDK for Apple and server-side Swift</td></tr>
+          <tr><td>Zig</td><td><a href="https://github.com/Autotouch-AI/autotouch-zig" rel="noopener">Autotouch-AI/autotouch-zig</a></td><td>Zero-dependency Zig 0.14+ client for auth, leads, and companies</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
 
-<h2>Integrations</h2>
-<p>Attio &middot; HubSpot &middot; Salesforce &middot; Gmail &middot; Outlook &middot; LinkedIn &middot; Instantly &middot; Smartlead &middot; La Growth Machine</p>
+  <section id="tour">
+    <h2>Product Tour</h2>
+    <div class="shots">
+      <figure><img src="https://xngmfnzrpywxbiqozmtj.supabase.co/storage/v1/object/public/listing-public/screenshots/home-screen.png" alt="Autotouch AI home screen" loading="lazy"><figcaption>Home: ask the agent for outbound help and review AI-suggested actions with fit scores and buying signals.</figcaption></figure>
+      <figure><img src="https://xngmfnzrpywxbiqozmtj.supabase.co/storage/v1/object/public/listing-public/screenshots/research-table-harness.png" alt="Research table built through the agent harness" loading="lazy"><figcaption>Research table: ask for a list in chat and the agent builds a 154-row enriched research table with next steps.</figcaption></figure>
+      <figure><img src="https://xngmfnzrpywxbiqozmtj.supabase.co/storage/v1/object/public/listing-public/screenshots/agent-actions.png" alt="Agent actions approval queue" loading="lazy"><figcaption>Actions: suggested next steps with fit scores and why-now evidence, ready for a rep to approve or dismiss.</figcaption></figure>
+      <figure><img src="https://xngmfnzrpywxbiqozmtj.supabase.co/storage/v1/object/public/listing-public/screenshots/call-focus-mode.png" alt="Parallel dialer focus mode" loading="lazy"><figcaption>Dialer focus mode: call queue, AI call summary, and live prospect context on one screen.</figcaption></figure>
+    </div>
+  </section>
 
-<h2>For teams that build</h2>
-<ul>
-<li>Remote MCP server (Streamable HTTP, OAuth sign-in with an Autotouch account): <code>https://app.autotouch.ai/api/connected-apps/mcp</code>. Works with ChatGPT, Claude, Claude Code and other MCP clients. <a href="https://www.autotouch.ai/docs/api/connect-chatgpt-claude">Setup docs</a>.</li>
-<li>CLI: <code>pipx install autotouch-cli</code>. <a href="https://www.autotouch.ai/docs/api/cli">CLI docs</a>.</li>
-<li>Chrome extension that builds lists and sequences from LinkedIn: <a href="https://chromewebstore.google.com/detail/autotouch/mdlhhegpockemnjpbpbllimlgddplcle">Autotouch on the Chrome Web Store</a>.</li>
-<li>MCP server repository: <a href="https://github.com/Autotouch-AI/autotouch-mcp">Autotouch-AI/autotouch-mcp</a>.</li>
-</ul>
+  <section id="pricing">
+    <h2>Pricing &amp; Integrations</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Plan</th><th>Price</th><th>Includes</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Starter</td><td>$299/month</td><td>1 seat, 5,000 credits</td></tr>
+          <tr><td>Growth</td><td>From $599/month</td><td>2 seats, 12,000 credits (extra seats $100)</td></tr>
+          <tr><td>Enterprise</td><td>Custom</td><td>100,000+ credits</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:12px">No free plan or public trial — try the live interactive demo on <a href="https://www.autotouch.ai" rel="noopener">www.autotouch.ai</a> with no signup and 50 free credits, or <a href="https://www.autotouch.ai/talk-to-sales" rel="noopener">talk to sales</a>.</p>
+    <p><strong>Integrations:</strong> Attio &middot; HubSpot &middot; Salesforce &middot; Gmail &middot; Outlook &middot; LinkedIn &middot; Instantly &middot; Smartlead &middot; La Growth Machine</p>
+  </section>
 
-<h2>Pricing</h2>
-<table>
-<tr><th>Plan</th><th>Price</th><th>Includes</th></tr>
-<tr><td>Starter</td><td>$299/month</td><td>1 seat, 5,000 credits</td></tr>
-<tr><td>Growth</td><td>from $599/month</td><td>2 seats, 12,000 credits; extra seats $100</td></tr>
-<tr><td>Enterprise</td><td>Custom</td><td>100,000+ credits</td></tr>
-</table>
-<p>See current plans at <a href="https://www.autotouch.ai">autotouch.ai</a> or <a href="https://www.autotouch.ai/talk-to-sales">talk to sales</a>.</p>
-
-<h2>Links</h2>
-<ul>
-<li>Website: <a href="https://www.autotouch.ai">www.autotouch.ai</a></li>
-<li>Docs: <a href="https://www.autotouch.ai/docs">autotouch.ai/docs</a></li>
-<li>Blog: <a href="https://www.autotouch.ai/blog">autotouch.ai/blog</a></li>
-<li>Reviews: <a href="https://www.g2.com/products/autotouch-ai/reviews">Autotouch AI on G2</a></li>
-<li>LinkedIn: <a href="https://www.linkedin.com/company/autotouch-ai/">Autotouch AI on LinkedIn</a></li>
-<li>Product Hunt: <a href="https://www.producthunt.com/products/autotouch-ai">Autotouch AI on Product Hunt</a></li>
-<li>Crunchbase: <a href="https://www.crunchbase.com/organization/autotouch-ai">Autotouch AI on Crunchbase</a></li>
-</ul>
-
-<footer>&copy; Autotouch AI &middot; New York, NY &middot; <a href="https://www.autotouch.ai">autotouch.ai</a></footer>
+  <section id="links">
+    <h2>Official Links &amp; Resources</h2>
+    <ul class="clean">
+      <li><strong>Homepage &amp; Live Demo:</strong> <a href="https://www.autotouch.ai" rel="noopener">https://www.autotouch.ai</a></li>
+      <li><strong>Developer Docs &amp; REST API:</strong> <a href="https://www.autotouch.ai/docs" rel="noopener">https://www.autotouch.ai/docs</a></li>
+      <li><strong>Remote &amp; npm MCP Server:</strong> <a href="https://github.com/Autotouch-AI/autotouch-mcp" rel="noopener">https://github.com/Autotouch-AI/autotouch-mcp</a></li>
+      <li><strong>Go SDK &amp; Standalone CLI:</strong> <a href="https://github.com/Autotouch-AI/autotouch-go" rel="noopener">https://github.com/Autotouch-AI/autotouch-go</a></li>
+      <li><strong>Webhook Starter:</strong> <a href="https://github.com/Autotouch-AI/autotouch-webhook-starter" rel="noopener">https://github.com/Autotouch-AI/autotouch-webhook-starter</a></li>
+      <li><strong>Chrome Extension:</strong> <a href="https://chromewebstore.google.com/detail/autotouch/mdlhhegpockemnjpbpbllimlgddplcle" rel="noopener">Autotouch on Chrome Web Store</a></li>
+      <li><strong>LinkedIn (Official Social):</strong> <a href="https://www.linkedin.com/company/autotouch-ai/" rel="noopener">https://www.linkedin.com/company/autotouch-ai/</a></li>
+      <li><strong>Reviews &amp; Profiles:</strong> <a href="https://www.g2.com/products/autotouch-ai/reviews" rel="noopener">G2</a> &middot; <a href="https://www.crunchbase.com/organization/autotouch-ai" rel="noopener">Crunchbase</a> &middot; <a href="https://www.producthunt.com/products/autotouch-ai" rel="noopener">Product Hunt</a></li>
+    </ul>
+  </section>
 </main>
+
+<footer>
+  <div class="wrap foot-row">
+    <div>&copy; Autotouch AI &middot; Founded June 2024 &middot; New York, NY &middot; <a href="mailto:nic@autotouch.ai">nic@autotouch.ai</a></div>
+    <div><a href="https://www.autotouch.ai" rel="noopener">autotouch.ai</a> &middot; <a href="https://www.autotouch.ai/docs" rel="noopener">Docs</a> &middot; <a href="https://www.linkedin.com/company/autotouch-ai/" rel="noopener">LinkedIn</a></div>
+  </div>
+</footer>
 </body>
 </html>
